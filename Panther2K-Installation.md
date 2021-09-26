@@ -50,7 +50,7 @@ Panther2K supports creating both Legacy and UEFI based installations of Windows.
 
 Here Panther2K will ask you which partitions you want to use for the installation. Possible partitions will be displayed in a list:
 
-![Imgur](https://i.imgur.com/5eCKjek.png)
+![Imgur](https://i.imgur.com/5eCKjek.png)<br>
 Depending on the type of installation (BIOS or Legacy) this screen will appear two or three times. (	
  > **Common errors related to partitions:**
  > * Any error with code 0x00000005
@@ -60,4 +60,20 @@ Depending on the type of installation (BIOS or Legacy) this screen will appear t
  >  * Mounting partition to mount point ?:\$Panther2K\??? failed (0x00000001)
  >    * Indicative of a working directory on a non NTFS drive. Panther2K must be ran from an NTFS drive in order to properly mount partitions.
 
-# To be finished.
+# Installation and boot creation Phase
+
+As soon as you have selected your partitions, Panther2K will start installing Windows. This should take about 4 to 5 minutes to finish:
+
+![Imgur](https://i.imgur.com/HNSItLC.png)
+
+When the Windows files have been copied, Panther2K will make the installation bootable:
+
+
+
+This step should only take about 10 seconds.
+
+# The End
+
+Panther2K has finished installing Windows on your computer. After restarting your computer should boot right into your Windows installation.
+
+
