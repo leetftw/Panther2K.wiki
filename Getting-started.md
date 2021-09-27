@@ -38,11 +38,12 @@ The bootable ISO installation can be used in cases where a live installation isn
 
 ## Prerequisites
 
-Rufus (available [here](https://rufus.ie/))
-The Panther2K boot ISO (~~available here~~ Not available yet)
-The latest Panther2K build (see [Download Panther2K](#Download%20Panther2K) under the Live installation guide)
-A Windows ISO (see [Download Windows](#Download%20Windows) under the Live installation guide)
-A USB flash drive with at least 8GB of space.*
+ - Rufus (available [here](https://rufus.ie/))
+ - The Panther2K boot ISO (~~available here~~ Not available yet)
+ - The latest Panther2K build (see [Download Panther2K](#Download%20Panther2K) under the Live installation guide)
+ - A Windows ISO (see [Download Windows](#Download%20Windows) under the Live installation guide)
+ - A USB flash drive with at least 8GB of space.*
+
 Make sure you download all these files **with the correct architecture (x86/x64)** before starting with creating a bootable installer.
 > (*) Smaller drives might work, but more recent WIM files are more than 4GB in size.
 
