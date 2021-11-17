@@ -79,7 +79,7 @@ For `Custom`, see the config properties below.
     Console\LightForegroundColor
     Console\DarkForegroundColor
   
-Color values for a custom color scheme. Format with seperating commas and no spaces, for example: `255, 0, 255` (#FF00FF)
+Color values for a custom color scheme. Format with seperating commas and no spaces, for example: `255,0,255` (#FF00FF)
 
 # Phase 1: Welcome Phase
 
@@ -149,20 +149,28 @@ The partitions have a list of restrictions that need to be met in order to show 
 |Recovery:  |NTFS*       |-                        |500MB   |
 |Windows:   |NTFS**      |WIM size + Install size  |-       |
  > \* Can be overriden in config (Phase4\AllowOtherFileSystems)
+
  > ** Can not be overriden. Windows must reside in a NTFS path.
- > *** These values are in MB (a million bytes), not MiB (1 048 576 bytes)
+
+ > Note: These values are in MB (a million bytes), not MiB (1 048 576 bytes)
+
  > Note: These restrictions only apply when settings the value of a partition to "Ask". When you manually set a partition, these values will be ignored.
 ---
 Other notes about partitions in Panther2K:
 
- > Note: You should only use the mount point when running Panther2K from an already installed system, not from the bootable image, as mount points can change from boot to boot on WinPE. 
- > Note: Be aware that Panther2K does not behave like Windows Setup. It will happily install Windows over an already existing installation if you are not careful with what partitions you supply here.
+ > Note: You should only use mount points to refer to a partition in the config when running Panther2K from an already installed system, and not from the bootable image! Mount points can change from boot to boot on WinPE.
+
+ > Note: Be aware that Panther2K does not behave like Windows Setup. It does not move your old Windows installation to `Windows.old`. It will happily install Windows over an already existing installation (as in: replace the files) if you are not careful with what partitions you supply in the config/select in the Setup.
 
 ---
 
     Phase4\AllowOtherFileSystems
 
 [Boolean] Removes file system restrictions displayed in the table above. The other criteria will still need to be met in order display a partition.
+
+    Phase4\AllowSmallVolumes
+
+[Boolean] Removes volume capacity and free space restrictions displayed in the table above. The other criteria will still need to be met in order display a partition.
 
 # Phase 5: Installation Phase
 
